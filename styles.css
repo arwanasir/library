@@ -1,0 +1,106 @@
+
+
+#library{
+    background-color: rgb(1, 52, 59);
+    color: rgb(250, 250, 250);
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+    gap: 3px;
+    max-width: 70%;
+    border: 1px solid white; 
+    
+}
+#main{
+    display: flex;
+
+}
+#newbook{
+    display: flex;
+    flex-direction: column;
+    background-color:rgb(32, 113, 113);
+    
+}
+#newbook{
+    margin-left: 40px;
+}
+#p{
+    font-weight: bold;
+    font-size: xx-large;
+    text-align: center;
+}
+.p{
+    text-align: center;
+}
+#inner{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    max-width: 30%;
+    height: 100vh;
+}
+label{
+    margin-bottom: 5px;
+    
+    
+}
+#reads{
+    width: 40px;
+    height: 20px;
+}
+.one{
+    margin-top: 5px;
+}
+input{
+    width: 400px;
+    height: 20px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border:1px rgb(4, 105, 145) solid;
+    background-color:rgb(173, 206, 206);
+}
+#submit{
+    width: 140px;
+    height: 25px;
+    margin-left: 100px;
+    border-radius: 5px;
+    border:1px rgb(61, 165, 206) solid;
+    background-color:rgb(7, 89, 92);
+    color: #fff;
+}
+#close{
+    width: 140px;
+    height: 25px;
+    border-radius: 5px;
+    border:1px rgb(61, 165, 206) solid;
+    background-color:rgb(7, 89, 92);
+    color: #fff;
+    margin-left: 20px;
+    
+}
+#btns{
+    display: flex;
+}
+
+.books{
+    
+    background-color: rgb(30, 123, 148);
+    border:1px white solid;
+    margin : 8px;
+    padding:8px;
+    font-size:17px;
+    
+    
+}
+.status{
+    margin:5px  5px 8px 10px;
+    background-color: rgb(161, 229, 229);
+}
+.newbutton{
+    margin-left: 360px;
+    margin-bottom: 10px;
+    height: 30px;
+    width: 100px;
+    background-color: rgb(59, 98, 100);
+    color: #fff;
+}
+    
